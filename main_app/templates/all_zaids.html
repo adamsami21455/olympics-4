@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>All Zaids</h1>
+
+    {% for zaid in zaids %}
+    <div class='zaid-container.'>
+        <img class='zaid-images' src="{{zaid.zaid_image}}" alt="{{zaid.name}}">
+        <p>{{zaid.name}}</p>
+        <a href="/zaids/{{zaid.id}}">See Details</a> 
+    </div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% block content %}
+    <h1>Zaid Details</h1>
+
+    
+    <p>Name: {{zaid.name}}</p>
+    <img class='zaid-images' src="{{zaid.zaid_image}}" alt="{{zaid.name}}">
+    <br>
+    <a href="/zaids/{{zaid.id}}/edit">Edit Zaid</a>
+
+    <form action="/zaids/{{zaid.id}}/delete/" method='post'>
+        {% csrf_token %}
+        <button>Delete Zaid</button>
+    </form>
+
+{% endblock %}

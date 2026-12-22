@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+    {% if form.instance.id %}
+    <h1>Edit Zaid</h1>
+    {% else %}
+    <h1>Create Zaid</h1>
+    {% endif %}
+
+    <form method='post'></form>
+        {{form}}
+
+        {% if form.instance.id %}
+            <button>Edit Zaid</button>
+        {% else %}
+            <button>Create</button>
+        {% endif %}
+    </form>
+    
+{% endblock %}
